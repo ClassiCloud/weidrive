@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>WeiDrive · AI 与数码手记</title>
+<link>https://weidrive.net/</link>
+<atom:link href="https://weidrive.net/feed.xml" rel="self" type="application/rss+xml" />
+<description>AI 模型、技术与技能笔记；workbuddy 工作流；5G CPE、刷机与系统、手机；VPN 网络软件与配置的折腾记录。</description>
+<language>zh-CN</language>
+<item>
+<title>规划：AI 技能路线图（示例占位）</title>
+<link>https://weidrive.net/#notes</link>
+<guid isPermaLink="false">weidrive-ai-skills-roadmap</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+<description>把真正用顺的 AI 技能按能力分层：基础（prompt、上下文设计）→ 应用（检索增强、工具调用）→ 工程（多智能体、评估）。每条配最小可运行示例。此条为占位笔记。</description>
+</item>
+<item>
+<title>规划：用 workbuddy 搭一套日常 AI 工作流（示例占位）</title>
+<link>https://weidrive.net/#notes</link>
+<guid isPermaLink="false">weidrive-workbuddy-workflow</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+<description>记录每天真实在用的自动化链路：邮件/日历触发 → LLM 摘要 → 写入笔记系统 → 推送提醒。工具选型与失败教训都写在这里。此条为占位笔记。</description>
+</item>
+<item>
+<title>规划：5G CPE 选购与组网笔记（示例占位）</title>
+<link>https://weidrive.net/#notes</link>
+<guid isPermaLink="false">weidrive-5gcpe-notes</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+<description>从频段（n78/n79）、Sub-6 与毫米波，到 SIM 开通、固件更新与副路由组网，按买之前看什么 / 装的时候做什么 / 出问题怎么查三段写。此条为占位笔记。</description>
+</item>
+<item>
+<title>规划：刷机与系统折腾入门（示例占位）</title>
+<link>https://weidrive.net/#notes</link>
+<guid isPermaLink="false">weidrive-flash-notes</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+<description>常见机型（含 OPPO 等）的解锁 BL、Root 与刷机思路，开放系统（LineageOS 等）折腾记录；附风险声明。此条为占位笔记。</description>
+</item>
+<item>
+<title>规划：VPN 软件与配置速查（示例占位）</title>
+<link>https://weidrive.net/#notes</link>
+<guid isPermaLink="false">weidrive-vpn-notes</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+<description>按协议分册：WireGuard 最省事、OpenVPN 最兼容、mihomo/Clash 玩分流；每个协议附最小可行配置与踩坑清单。此条为占位笔记。</description>
+</item>
+<item>
+<title>从 Google Domains 迁移到 Squarespace Domains 的记录</title>
+<link>https://weidrive.net/#notes</link>
+<guid isPermaLink="false">weidrive-domain-migration</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+<description>2026 年 Google Domains 并入 Squarespace，weidrive.net 跟着转过来：转移期间 DNS 保持解析、到期时间自动平移、迁移后确认 Squarespace 的 DNS 记录管理可用。域名、DNS、静态站点可分离管理这件事值得写下来。</description>
+</item>
+</channel>
+</rss>
