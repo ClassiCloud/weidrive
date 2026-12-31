@@ -62,7 +62,6 @@ const SITE = {
     { title: "mihomo（Clash Meta）", url: "https://wiki.metacubex.one/", desc: "Clash 内核：规则、策略组与订阅管理。", category: "VPN 网络软件与配置", tags: ["clash", "分流", "内核"], letter: "mi", hue: 25 },
     { title: "v2rayA", url: "https://v2raya.org/", desc: "图形化多协议客户端，前端友好。", category: "VPN 网络软件与配置", tags: ["v2ray", "gui"], letter: "v2", hue: 40 },
     { title: "Outline by Jigsaw", url: "https://getoutline.org/", desc: "一键部署的 Shadowsocks 服务端。", category: "VPN 网络软件与配置", tags: [" Shadowsocks", "部署"], letter: "OU", hue: 15 },
-    { title: "我的 Clash 分流笔记", url: "https://weicloud.work/clash.html", desc: "旧站沉淀：两个开源配置仓库的用法说明。", category: "VPN 网络软件与配置", tags: ["clash", "笔记"], letter: "CV", hue: 10 }
   ],
 
   /* 公开笔记：link 可留空表示站内笔记 */
@@ -121,9 +120,7 @@ const SITE = {
 
   /* 联系方式（不展示电子邮件地址） */
   contacts: [
-    { type: "link", label: "GitHub", value: "github.com/xiaobingtang", url: "https://github.com/xiaobingtang", hint: "开源与代码", hue: 46 },
-    { type: "link", label: "旧站", value: "weicloud.work", url: "https://weicloud.work", hint: "还在运营", hue: 45 },
-    { type: "link", label: "RSS", value: "weidrive.net/feed.xml", url: "/feed.xml", hint: "订阅更新", hue: 38 }
+            { type: "link", label: "RSS", value: "weidrive.net/feed.xml", url: "/feed.xml", hint: "订阅更新", hue: 38 }
   ],
 
   /* 技能标签 */
