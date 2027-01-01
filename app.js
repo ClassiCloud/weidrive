@@ -224,7 +224,7 @@
 
   /* ---------- 滚动显现 ---------- */
   if ("IntersectionObserver" in window) {
-    const targets = $$(".section-head, .card, .note, .project, .about-card, .contact-card, .stats li");
+    const targets = $$(".section-head, .card, .note, .project, .contact-card, .stats li");
     const io = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (en) {
